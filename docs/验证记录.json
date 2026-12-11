@@ -1,0 +1,88 @@
+{
+  "samples": [
+    {
+      "sample": "energy",
+      "wallSeconds": 2.813,
+      "peakWorkingMiB": 242.9,
+      "peakPrivateSampleMiB": 176.7,
+      "cpuSeconds": 0.641,
+      "machineAverageCPUPercent": 1.42,
+      "result": {
+        "Latex": "E \\! = m c ^ { 2 }",
+        "Error": null,
+        "ElapsedMs": 2305
+      }
+    },
+    {
+      "sample": "fraction",
+      "wallSeconds": 2.688,
+      "peakWorkingMiB": 242.9,
+      "peakPrivateSampleMiB": 169.1,
+      "cpuSeconds": 0.688,
+      "machineAverageCPUPercent": 1.6,
+      "result": {
+        "Latex": "\\frac { a + b } { c }",
+        "Error": null,
+        "ElapsedMs": 2337
+      }
+    },
+    {
+      "sample": "integral",
+      "wallSeconds": 2.782,
+      "peakWorkingMiB": 242.8,
+      "peakPrivateSampleMiB": 175.9,
+      "cpuSeconds": 0.422,
+      "machineAverageCPUPercent": 0.95,
+      "result": {
+        "Latex": "\\int _ { 0 } ^ { 1 } \\! x ^ { 2 } \\, d x = \\frac { 1 } { 3 }",
+        "Error": null,
+        "ElapsedMs": 2530
+      }
+    },
+    {
+      "sample": "sum",
+      "wallSeconds": 3.172,
+      "peakWorkingMiB": 243.9,
+      "peakPrivateSampleMiB": 177.5,
+      "cpuSeconds": 1.219,
+      "machineAverageCPUPercent": 2.4,
+      "result": {
+        "Latex": "\\underset { n = 1 } { \\overset { \\infty } { \\sum } } \\frac { 1 } { n ^ { 2 } } = \\frac { \\pi ^ { 2 } } { 6 }",
+        "Error": null,
+        "ElapsedMs": 2889
+      }
+    },
+    {
+      "sample": "root",
+      "wallSeconds": 2.938,
+      "peakWorkingMiB": 243.1,
+      "peakPrivateSampleMiB": 176.8,
+      "cpuSeconds": 1.156,
+      "machineAverageCPUPercent": 2.46,
+      "result": {
+        "Latex": "x = \\frac { - b \\; \\pm \\; \\sqrt { b ^ { 2 } \\; - \\; 4 a c } } { 2 a }",
+        "Error": null,
+        "ElapsedMs": 2637
+      }
+    },
+    {
+      "sample": "blank",
+      "wallSeconds": 1.672,
+      "peakWorkingMiB": 221.0,
+      "peakPrivateSampleMiB": 157.3,
+      "cpuSeconds": 0.391,
+      "machineAverageCPUPercent": 1.46,
+      "result": {
+        "Latex": null,
+        "Error": "选区过于空白或模糊，请重新框选清晰公式。",
+        "ElapsedMs": 1393
+      }
+    }
+  ],
+  "idle": {
+    "workingMiB": 108.1,
+    "privateMiB": 48.6,
+    "cpuSecondsOver3Seconds": 0.0
+  },
+  "logicalCPUs": 16
+}
