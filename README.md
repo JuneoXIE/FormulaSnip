@@ -2,8 +2,6 @@
 
 离线 Windows 截图公式 OCR，单 EXE 内置模型，识别后自动复制 LaTeX。
 
-**作者：Ningwei (@JuneoXIE) 与 OpenAI Codex 协作开发。** 用户提出需求和测试反馈，OpenAI Codex 协助设计、实现、排错与打包。本仓库由 [@JuneoXIE](https://github.com/JuneoXIE) 维护，不是 OpenAI 官方产品。
-
 ## 下载与运行
 
 **[下载当前 Windows 版本](https://github.com/JuneoXIE/FormulaSnip/releases/latest)** · Windows 10/11 x64。
